@@ -1,0 +1,117 @@
+body {
+    background-color: #222;
+    color: white;
+}
+
+main {
+    width: 400px;
+    margin: 0px auto;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+aside {
+    width: 200px;
+    float: right;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-bottom: 5px;
+    font-size: 30pt;
+    text-align: center;
+}
+
+input {
+    height: 30px;
+    background-color: #555;
+    border: none;
+}
+
+form {
+    border: 1px solid white;
+    padding: 30px;
+    text-align: center;
+    margin: 10px;
+}
+
+input#task-name {
+    height: 30px;
+    background-color: #555;
+    border: none;
+    margin-right: 2px;
+    width: 81%;
+    color: #ccc;
+}
+
+button {
+    height: 32px;
+    background-color: rgb(95, 95, 238);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(114, 114, 236);
+}
+
+button:active {
+    background-color: rgb(154, 154, 231);
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background-color: rgb(95, 95, 238);
+    height: 15px;
+    padding: 10px;
+    margin: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+li:hover {
+    background-color: rgb(114, 114, 236);
+}
+
+li:active {
+    background-color: rgb(154, 154, 231);
+}
+
+input#task-delete {
+    height: 25px;
+    background-color: rgb(236, 71, 71);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input#task-delete:hover {
+    background-color: rgb(230, 108, 108);
+}
+
+input#task-delete:active {
+    background-color: rgb(223, 146, 146);
+}
+
+footer {
+    text-align: center;
+    color: #ccc;
+    width: 400px;
+    margin: 0px auto;
+}
